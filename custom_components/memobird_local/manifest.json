@@ -4,6 +4,9 @@
   "after_dependencies": [
     "camera"
   ],
+  "categories": [
+    "computers_network.printers"
+  ],
   "codeowners": [
     "@Tozapid"
   ],
